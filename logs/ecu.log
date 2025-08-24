@@ -1,0 +1,92 @@
+2025-08-24 02:07:09,342 [INFO] Logger initialized at /home/miota/Documents/lyra-test/logs/ecu.log
+2025-08-24 02:07:56,549 [INFO] Logger initialized at /home/miota/Documents/lyra-test/logs/ecu.log
+2025-08-24 02:08:21,644 [INFO] Logger initialized at /home/miota/Documents/lyra-test/logs/ecu.log
+2025-08-24 02:08:21,664 [INFO] Created a socket
+2025-08-24 02:08:21,664 [INFO] RX VehicleSpeedKph: 1.50 km/h, Counter=0
+2025-08-24 02:08:21,665 [INFO] ECU simulator running on vcan0
+2025-08-24 02:08:21,765 [INFO] RX VehicleSpeedKph: 3.00 km/h, Counter=1
+2025-08-24 02:08:21,866 [INFO] RX VehicleSpeedKph: 4.50 km/h, Counter=2
+2025-08-24 02:08:21,967 [INFO] RX VehicleSpeedKph: 6.00 km/h, Counter=3
+2025-08-24 02:08:22,068 [INFO] RX VehicleSpeedKph: 7.50 km/h, Counter=4
+2025-08-24 02:08:22,168 [INFO] RX VehicleSpeedKph: 9.00 km/h, Counter=5
+2025-08-24 02:08:22,269 [INFO] RX VehicleSpeedKph: 10.50 km/h, Counter=6
+2025-08-24 02:08:22,370 [INFO] RX VehicleSpeedKph: 12.00 km/h, Counter=7
+2025-08-24 02:08:22,470 [INFO] RX VehicleSpeedKph: 13.50 km/h, Counter=8
+2025-08-24 02:08:22,571 [INFO] RX VehicleSpeedKph: 15.00 km/h, Counter=9
+2025-08-24 02:08:30,279 [INFO] Logger initialized at /home/miota/Documents/lyra-test/logs/ecu.log
+2025-08-24 02:08:30,287 [INFO] Created a socket
+2025-08-24 02:08:30,289 [INFO] RX VehicleSpeedKph: 1.50 km/h, Counter=0
+2025-08-24 02:08:30,289 [INFO] ECU simulator running on vcan0
+2025-08-24 02:08:30,389 [INFO] RX VehicleSpeedKph: 3.00 km/h, Counter=1
+2025-08-24 02:08:30,490 [INFO] RX VehicleSpeedKph: 4.50 km/h, Counter=2
+2025-08-24 02:08:30,591 [INFO] RX VehicleSpeedKph: 6.00 km/h, Counter=3
+2025-08-24 02:08:30,691 [INFO] RX VehicleSpeedKph: 7.50 km/h, Counter=4
+2025-08-24 02:08:30,792 [INFO] RX VehicleSpeedKph: 9.00 km/h, Counter=5
+2025-08-24 02:08:30,892 [INFO] RX VehicleSpeedKph: 10.50 km/h, Counter=6
+2025-08-24 02:08:30,993 [INFO] RX VehicleSpeedKph: 12.00 km/h, Counter=7
+2025-08-24 02:08:31,094 [INFO] RX VehicleSpeedKph: 13.50 km/h, Counter=8
+2025-08-24 02:08:31,194 [INFO] RX VehicleSpeedKph: 15.00 km/h, Counter=9
+2025-08-24 02:08:31,295 [INFO] RX VehicleSpeedKph: 16.50 km/h, Counter=10
+2025-08-24 02:08:58,312 [INFO] Logger initialized at /home/miota/Documents/lyra-test/logs/ecu.log
+2025-08-24 02:08:58,320 [INFO] Created a socket
+2025-08-24 02:08:58,322 [INFO] RX VehicleSpeedKph: 1.50 km/h, Counter=0
+2025-08-24 02:08:58,322 [INFO] ECU simulator running on vcan0
+2025-08-24 02:08:58,422 [INFO] RX VehicleSpeedKph: 3.00 km/h, Counter=1
+2025-08-24 02:08:58,523 [INFO] RX VehicleSpeedKph: 4.50 km/h, Counter=2
+2025-08-24 02:08:58,624 [INFO] RX VehicleSpeedKph: 6.00 km/h, Counter=3
+2025-08-24 02:08:58,725 [INFO] RX VehicleSpeedKph: 7.50 km/h, Counter=4
+2025-08-24 02:08:58,825 [INFO] RX VehicleSpeedKph: 9.00 km/h, Counter=5
+2025-08-24 02:08:58,926 [INFO] RX VehicleSpeedKph: 10.50 km/h, Counter=6
+2025-08-24 02:08:59,027 [INFO] RX VehicleSpeedKph: 12.00 km/h, Counter=7
+2025-08-24 02:08:59,128 [INFO] RX VehicleSpeedKph: 13.50 km/h, Counter=8
+2025-08-24 02:08:59,228 [INFO] RX VehicleSpeedKph: 15.00 km/h, Counter=9
+2025-08-24 02:08:59,329 [INFO] RX VehicleSpeedKph: 16.50 km/h, Counter=10
+2025-08-24 02:08:59,430 [INFO] RX VehicleSpeedKph: 18.00 km/h, Counter=11
+2025-08-24 02:08:59,531 [INFO] RX VehicleSpeedKph: 19.50 km/h, Counter=12
+2025-08-24 02:08:59,632 [INFO] RX VehicleSpeedKph: 21.00 km/h, Counter=13
+2025-08-24 02:08:59,732 [INFO] RX VehicleSpeedKph: 22.50 km/h, Counter=14
+2025-08-24 02:08:59,834 [INFO] RX VehicleSpeedKph: 24.00 km/h, Counter=15
+2025-08-24 02:08:59,934 [INFO] RX VehicleSpeedKph: 25.50 km/h, Counter=0
+2025-08-24 02:09:00,035 [INFO] RX VehicleSpeedKph: 27.00 km/h, Counter=1
+2025-08-24 02:09:00,136 [INFO] RX VehicleSpeedKph: 28.50 km/h, Counter=2
+2025-08-24 02:09:00,236 [INFO] RX VehicleSpeedKph: 30.00 km/h, Counter=3
+2025-08-24 02:09:00,337 [INFO] RX VehicleSpeedKph: 31.50 km/h, Counter=4
+2025-08-24 02:09:00,438 [INFO] RX VehicleSpeedKph: 33.00 km/h, Counter=5
+2025-08-24 02:09:00,539 [INFO] RX VehicleSpeedKph: 34.50 km/h, Counter=6
+2025-08-24 02:09:00,640 [INFO] RX VehicleSpeedKph: 36.00 km/h, Counter=7
+2025-08-24 02:09:00,741 [INFO] RX VehicleSpeedKph: 37.50 km/h, Counter=8
+2025-08-24 02:09:00,841 [INFO] RX VehicleSpeedKph: 39.00 km/h, Counter=9
+2025-08-24 02:09:00,942 [INFO] RX VehicleSpeedKph: 40.50 km/h, Counter=10
+2025-08-24 02:09:01,042 [INFO] RX VehicleSpeedKph: 42.00 km/h, Counter=11
+2025-08-24 02:09:01,143 [INFO] RX VehicleSpeedKph: 43.50 km/h, Counter=12
+2025-08-24 02:09:01,244 [INFO] RX VehicleSpeedKph: 45.00 km/h, Counter=13
+2025-08-24 02:09:01,344 [INFO] RX VehicleSpeedKph: 46.50 km/h, Counter=14
+2025-08-24 02:11:34,771 [INFO] Logger initialized at /home/miota/Documents/lyra-test/logs/ecu.log
+2025-08-24 02:11:34,780 [INFO] Created a socket
+2025-08-24 02:11:34,781 [INFO] RX VehicleSpeedKph: 1.50 km/h, Counter=0
+2025-08-24 02:11:34,781 [INFO] ECU simulator running on vcan0
+2025-08-24 02:11:34,881 [INFO] RX VehicleSpeedKph: 3.00 km/h, Counter=1
+2025-08-24 02:11:34,982 [INFO] RX VehicleSpeedKph: 4.50 km/h, Counter=2
+2025-08-24 02:11:35,083 [INFO] RX VehicleSpeedKph: 6.00 km/h, Counter=3
+2025-08-24 02:11:35,183 [INFO] RX VehicleSpeedKph: 7.50 km/h, Counter=4
+2025-08-24 02:11:35,284 [INFO] RX VehicleSpeedKph: 9.00 km/h, Counter=5
+2025-08-24 02:11:35,385 [INFO] RX VehicleSpeedKph: 10.50 km/h, Counter=6
+2025-08-24 02:12:00,225 [INFO] Logger initialized at /home/miota/Documents/lyra-test/logs/ecu.log
+2025-08-24 02:12:00,233 [INFO] Created a socket
+2025-08-24 02:12:00,234 [INFO] ECU simulator running on vcan0
+2025-08-24 02:12:00,234 [INFO] RX VehicleSpeedKph: 1.50 km/h, Counter=0
+2025-08-24 02:12:00,335 [INFO] RX VehicleSpeedKph: 3.00 km/h, Counter=1
+2025-08-24 02:12:00,435 [INFO] RX VehicleSpeedKph: 4.50 km/h, Counter=2
+2025-08-24 02:12:00,535 [INFO] RX VehicleSpeedKph: 6.00 km/h, Counter=3
+2025-08-24 02:12:00,636 [INFO] RX VehicleSpeedKph: 7.50 km/h, Counter=4
+2025-08-24 02:12:00,737 [INFO] RX VehicleSpeedKph: 9.00 km/h, Counter=5
+2025-08-24 02:12:00,837 [INFO] RX VehicleSpeedKph: 10.50 km/h, Counter=6
+2025-08-24 02:12:00,938 [INFO] RX VehicleSpeedKph: 12.00 km/h, Counter=7
+2025-08-24 02:12:22,818 [INFO] Logger initialized at /home/miota/Documents/lyra-test/logs/ecu.log
+2025-08-24 02:12:22,826 [INFO] Created a socket
+2025-08-24 02:12:22,827 [INFO] ECU simulator running on vcan0
+2025-08-24 02:12:22,827 [INFO] RX VehicleSpeedKph: 1.50 km/h, Counter=0
+2025-08-24 02:12:22,927 [INFO] RX VehicleSpeedKph: 3.00 km/h, Counter=1
+2025-08-24 02:12:23,028 [INFO] RX VehicleSpeedKph: 4.50 km/h, Counter=2
+2025-08-24 02:12:23,129 [INFO] RX VehicleSpeedKph: 6.00 km/h, Counter=3
+2025-08-24 02:12:23,230 [INFO] RX VehicleSpeedKph: 7.50 km/h, Counter=4
