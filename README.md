@@ -1,4 +1,5 @@
-# ECU Simulator (Python) + CAN Q&A
+# ECU Simulator
+refer to this README.md --> [text](https://github.com/lyraenergy/interview-embedded/blob/main/README.md)
 
 This repo contains:
 - A Python ECU simulator using `socketcan`, `python-can`, and `cantools` that encodes/decodes the DBC below.
